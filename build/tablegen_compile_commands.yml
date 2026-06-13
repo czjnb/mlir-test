@@ -1,0 +1,12 @@
+--- !FileInfo:
+  filepath: "/home/chengzj/Documents/projects/MLIR_TEST/HIPU-flow-design/include/Dialect/HIPU/IR/HIPUDialect.td"
+  includes: "/home/chengzj/Documents/projects/MLIR_TEST/HIPU-flow-design/include/Dialect/HIPU/IR;/home/chengzj/Documents/projects/MLIR_TEST/install/include;/home/chengzj/Documents/projects/MLIR_TEST/install/include"
+--- !FileInfo:
+  filepath: "/home/chengzj/Documents/projects/MLIR_TEST/HIPU-flow-design/include/Dialect/HIPU/IR/HIPUDialect.td"
+  includes: "/home/chengzj/Documents/projects/MLIR_TEST/HIPU-flow-design/include/Dialect/HIPU/IR;/home/chengzj/Documents/projects/MLIR_TEST/install/include;/home/chengzj/Documents/projects/MLIR_TEST/install/include"
+--- !FileInfo:
+  filepath: "/home/chengzj/Documents/projects/MLIR_TEST/HIPU-flow-design/include/Dialect/HIPU/IR/HIPUDialect.td"
+  includes: "/home/chengzj/Documents/projects/MLIR_TEST/HIPU-flow-design/include/Dialect/HIPU/IR;/home/chengzj/Documents/projects/MLIR_TEST/install/include;/home/chengzj/Documents/projects/MLIR_TEST/install/include"
+--- !FileInfo:
+  filepath: "/home/chengzj/Documents/projects/MLIR_TEST/HIPU-flow-design/include/Dialect/HIPU/IR/HIPUDialect.td"
+  includes: "/home/chengzj/Documents/projects/MLIR_TEST/HIPU-flow-design/include/Dialect/HIPU/IR;/home/chengzj/Documents/projects/MLIR_TEST/install/include;/home/chengzj/Documents/projects/MLIR_TEST/install/include"
